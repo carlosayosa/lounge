@@ -1,0 +1,774 @@
+<!DOCTYPE html>
+<!-- saved from url=(0073)file:///C:/Users/AAYOSA/Downloads/linkedin_article_airport_lounges_2.html -->
+<html lang="pt-BR"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Airport Lounges — LinkedIn Article</title>
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body {
+    font-family: Georgia, 'Times New Roman', serif;
+    background: #fff;
+    color: #1a1a1a;
+    line-height: 1.75;
+    max-width: 740px;
+    margin: 0 auto;
+    padding: 48px 32px 80px;
+  }
+
+  /* HERO */
+  .hero {
+    background: #0A1F3D;
+    color: #fff;
+    padding: 48px 40px 40px;
+    margin: 0 -32px 48px;
+    border-top: 4px solid #E8A020;
+  }
+  .hero-eyebrow {
+    font-family: 'Helvetica Neue', Arial, sans-serif;
+    font-size: 11px;
+    letter-spacing: 2.5px;
+    color: #E8A020;
+    text-transform: uppercase;
+    margin-bottom: 20px;
+  }
+  .hero h1 {
+    font-family: Georgia, serif;
+    font-size: 34px;
+    font-weight: 700;
+    line-height: 1.2;
+    color: #fff;
+    margin-bottom: 16px;
+  }
+  .hero-sub {
+    font-family: 'Helvetica Neue', Arial, sans-serif;
+    font-size: 15px;
+    color: #A8C8E8;
+    line-height: 1.6;
+  }
+
+  /* KPI STRIP */
+  .kpi-strip {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 2px;
+    background: #E8E8E8;
+    margin: 0 -32px 48px;
+  }
+  .kpi-cell {
+    background: #fff;
+    padding: 20px 16px;
+    text-align: center;
+  }
+  .kpi-val {
+    font-family: 'Helvetica Neue', Arial, sans-serif;
+    font-size: 26px;
+    font-weight: 700;
+    color: #0A1F3D;
+    line-height: 1;
+    margin-bottom: 6px;
+  }
+  .kpi-val.accent { color: #1A7A3C; }
+  .kpi-val.amber  { color: #E8A020; }
+  .kpi-lbl {
+    font-family: 'Helvetica Neue', Arial, sans-serif;
+    font-size: 10px;
+    letter-spacing: 0.8px;
+    color: #888;
+    text-transform: uppercase;
+  }
+
+  /* BODY TEXT */
+  p {
+    font-size: 16.5px;
+    color: #2a2a2a;
+    margin-bottom: 22px;
+    line-height: 1.8;
+  }
+  strong { color: #0A1F3D; }
+
+  /* HEADINGS */
+  h2 {
+    font-family: Georgia, serif;
+    font-size: 24px;
+    font-weight: 700;
+    color: #0A1F3D;
+    margin: 48px 0 16px;
+    padding-bottom: 10px;
+    border-bottom: 2px solid #E8A020;
+  }
+  h3 {
+    font-family: 'Helvetica Neue', Arial, sans-serif;
+    font-size: 14px;
+    font-weight: 700;
+    color: #0A1F3D;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    margin: 32px 0 10px;
+  }
+
+  /* DIVIDER */
+  .divider {
+    border: none;
+    border-top: 1px solid #e8e8e8;
+    margin: 40px 0;
+  }
+
+  /* MODEL BOX */
+  .model-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 0;
+    border: 1px solid #e0e0e0;
+    margin: 28px 0 36px;
+  }
+  .model-card {
+    padding: 24px 22px;
+  }
+  .model-card:first-child {
+    border-right: 1px solid #e0e0e0;
+    background: #EAF2FB;
+  }
+  .model-card:last-child {
+    background: #EAF7EE;
+  }
+  .model-tag {
+    font-family: 'Helvetica Neue', Arial, sans-serif;
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 1.5px;
+    text-transform: uppercase;
+    padding: 4px 10px;
+    border-radius: 2px;
+    display: inline-block;
+    margin-bottom: 12px;
+  }
+  .model-tag.blue { background: #1355A0; color: #fff; }
+  .model-tag.green { background: #1A7A3C; color: #fff; }
+  .model-card h4 {
+    font-family: Georgia, serif;
+    font-size: 17px;
+    color: #0A1F3D;
+    margin-bottom: 10px;
+  }
+  .model-card p {
+    font-size: 14px;
+    color: #444;
+    margin-bottom: 12px;
+    line-height: 1.65;
+  }
+  .model-examples {
+    font-family: 'Helvetica Neue', Arial, sans-serif;
+    font-size: 12px;
+    color: #666;
+    border-top: 1px solid rgba(0,0,0,0.08);
+    padding-top: 10px;
+    line-height: 1.5;
+  }
+
+  /* CHART — GROWTH BAR */
+  .chart-wrap {
+    background: #f9f9f9;
+    border: 1px solid #e8e8e8;
+    padding: 28px 24px 20px;
+    margin: 28px 0 36px;
+  }
+  .chart-title {
+    font-family: 'Helvetica Neue', Arial, sans-serif;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    color: #888;
+    margin-bottom: 20px;
+  }
+  .bar-row {
+    display: flex;
+    align-items: center;
+    margin-bottom: 10px;
+    gap: 10px;
+  }
+  .bar-label {
+    font-family: 'Helvetica Neue', Arial, sans-serif;
+    font-size: 12px;
+    color: #555;
+    width: 36px;
+    text-align: right;
+    flex-shrink: 0;
+  }
+  .bar-track {
+    flex: 1;
+    background: #ebebeb;
+    height: 28px;
+    position: relative;
+    border-radius: 2px;
+    overflow: hidden;
+  }
+  .bar-fill {
+    height: 100%;
+    border-radius: 2px;
+    display: flex;
+    align-items: center;
+    padding-left: 10px;
+  }
+  .bar-fill span {
+    font-family: 'Helvetica Neue', Arial, sans-serif;
+    font-size: 12px;
+    font-weight: 700;
+    color: #fff;
+    white-space: nowrap;
+  }
+  .bar-note {
+    font-family: 'Helvetica Neue', Arial, sans-serif;
+    font-size: 10px;
+    color: #aaa;
+    width: 56px;
+    flex-shrink: 0;
+    text-align: right;
+  }
+
+  /* SEGMENT CARDS */
+  .seg-grid {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    gap: 3px;
+    margin: 20px 0 32px;
+  }
+  .seg-card {
+    padding: 14px 10px;
+    color: #fff;
+    border-radius: 3px;
+  }
+  .seg-card-label {
+    font-family: 'Helvetica Neue', Arial, sans-serif;
+    font-size: 10px;
+    opacity: 0.85;
+    margin-bottom: 8px;
+    line-height: 1.3;
+  }
+  .seg-card-val {
+    font-family: 'Helvetica Neue', Arial, sans-serif;
+    font-size: 20px;
+    font-weight: 700;
+    margin-bottom: 4px;
+  }
+  .seg-card-sub {
+    font-family: 'Helvetica Neue', Arial, sans-serif;
+    font-size: 9px;
+    opacity: 0.75;
+    line-height: 1.3;
+  }
+
+  /* ACCESS CARDS — 4 cols */
+  .acc-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 3px;
+    margin: 20px 0 32px;
+  }
+
+  /* USR CARDS — 3 cols */
+  .usr-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 3px;
+    margin: 20px 0 32px;
+  }
+
+  /* REGIONAL TABLE */
+  .region-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 24px 0 36px;
+    font-family: 'Helvetica Neue', Arial, sans-serif;
+    font-size: 13px;
+  }
+  .region-table th {
+    background: #0A1F3D;
+    color: #fff;
+    padding: 10px 12px;
+    text-align: left;
+    font-weight: 600;
+    font-size: 11px;
+    letter-spacing: 0.5px;
+  }
+  .region-table td {
+    padding: 10px 12px;
+    border-bottom: 1px solid #ebebeb;
+    vertical-align: top;
+    color: #333;
+    line-height: 1.5;
+  }
+  .region-table tr:nth-child(even) td { background: #f9f9f9; }
+  .region-table tr.latam-row td {
+    background: #EAF7EE;
+    font-weight: 600;
+    color: #1A7A3C;
+  }
+  .cagr-pill {
+    display: inline-block;
+    padding: 2px 8px;
+    border-radius: 10px;
+    font-size: 11px;
+    font-weight: 700;
+  }
+  .cagr-blue   { background: #EAF2FB; color: #1355A0; }
+  .cagr-green  { background: #EAF7EE; color: #1A7A3C; }
+  .cagr-amber  { background: #FFF4E0; color: #B8760A; }
+
+  /* DRIVER BLOCKS */
+  .driver {
+    display: flex;
+    gap: 16px;
+    margin-bottom: 24px;
+    align-items: flex-start;
+  }
+  .driver-num {
+    font-family: 'Helvetica Neue', Arial, sans-serif;
+    font-size: 13px;
+    font-weight: 700;
+    color: #fff;
+    background: #0A1F3D;
+    width: 28px;
+    height: 28px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+    margin-top: 2px;
+  }
+  .driver-body h4 {
+    font-family: 'Helvetica Neue', Arial, sans-serif;
+    font-size: 14px;
+    font-weight: 700;
+    color: #0A1F3D;
+    margin-bottom: 6px;
+  }
+  .driver-body p {
+    font-size: 14.5px;
+    color: #444;
+    margin-bottom: 0;
+    line-height: 1.7;
+  }
+
+  /* CYCLE */
+  .cycle-list {
+    list-style: none;
+    margin: 20px 0 32px;
+    border-left: 3px solid #1A7A3C;
+    padding-left: 0;
+  }
+  .cycle-list li {
+    display: flex;
+    gap: 14px;
+    padding: 12px 16px;
+    border-bottom: 1px solid #f0f0f0;
+    align-items: flex-start;
+  }
+  .cycle-list li:last-child { border-bottom: none; }
+  .cycle-n {
+    font-family: 'Helvetica Neue', Arial, sans-serif;
+    font-size: 13px;
+    font-weight: 700;
+    color: #fff;
+    background: #1A7A3C;
+    width: 24px;
+    height: 24px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+    margin-top: 1px;
+  }
+  .cycle-text {
+    font-family: 'Helvetica Neue', Arial, sans-serif;
+    font-size: 14px;
+    color: #333;
+    line-height: 1.6;
+  }
+
+  /* HIGHLIGHT BOX */
+  .highlight {
+    background: #0A1F3D;
+    color: #fff;
+    padding: 28px 32px;
+    margin: 36px 0;
+    border-left: 4px solid #E8A020;
+  }
+  .highlight p {
+    font-size: 17px;
+    color: #e8e8e8;
+    margin-bottom: 0;
+    line-height: 1.7;
+  }
+  .highlight strong { color: #E8A020; }
+
+  /* LATAM MARKETS */
+  .latam-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 12px;
+    margin: 24px 0 36px;
+  }
+  .latam-card {
+    border: 1px solid #e0e0e0;
+    padding: 18px 18px 14px;
+  }
+  .latam-flag {
+    font-family: 'Helvetica Neue', Arial, sans-serif;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    color: #1A7A3C;
+    margin-bottom: 8px;
+  }
+  .latam-card h4 {
+    font-family: Georgia, serif;
+    font-size: 16px;
+    color: #0A1F3D;
+    margin-bottom: 8px;
+  }
+  .latam-card p {
+    font-size: 13px;
+    color: #555;
+    line-height: 1.6;
+    margin-bottom: 0;
+  }
+  .latam-airports {
+    font-family: 'Helvetica Neue', Arial, sans-serif;
+    font-size: 11px;
+    color: #888;
+    margin-top: 8px;
+    border-top: 1px solid #f0f0f0;
+    padding-top: 8px;
+  }
+
+  /* FOOTER */
+  .article-footer {
+    margin-top: 56px;
+    border-top: 1px solid #e8e8e8;
+    padding-top: 24px;
+  }
+  .article-footer p {
+    font-family: 'Helvetica Neue', Arial, sans-serif;
+    font-size: 13px;
+    color: #888;
+    margin-bottom: 8px;
+    line-height: 1.5;
+  }
+  .tags {
+    font-family: 'Helvetica Neue', Arial, sans-serif;
+    font-size: 12px;
+    color: #1355A0;
+    margin-top: 16px;
+    line-height: 2;
+  }
+
+  @media (max-width: 600px) {
+    .kpi-strip { grid-template-columns: repeat(2,1fr); }
+    .model-grid { grid-template-columns: 1fr; }
+    .seg-grid { grid-template-columns: repeat(2,1fr); }
+    .acc-grid { grid-template-columns: repeat(2,1fr); }
+    .latam-grid { grid-template-columns: 1fr; }
+    .hero { padding: 32px 24px; }
+    body { padding: 32px 20px 60px; }
+  }
+</style>
+</head>
+<body>
+
+<!-- HERO -->
+<div class="hero">
+  <div class="hero-eyebrow">Mercado Global · Análise 2025–2034</div>
+  <h1>Airport lounges deixaram de ser salas de espera. Viraram o negócio mais rentável dentro de um aeroporto.</h1>
+  <p class="hero-sub">E a América Latina está no centro da próxima onda de crescimento global do setor.</p>
+</div>
+
+<!-- KPI STRIP -->
+<div class="kpi-strip">
+  <div class="kpi-cell">
+    <div class="kpi-val">US$6,8B</div>
+    <div class="kpi-lbl">Mercado 2025</div>
+  </div>
+  <div class="kpi-cell">
+    <div class="kpi-val amber">US$13,2B</div>
+    <div class="kpi-lbl">Previsão 2034</div>
+  </div>
+  <div class="kpi-cell">
+    <div class="kpi-val">7,6%</div>
+    <div class="kpi-lbl">CAGR Global</div>
+  </div>
+  <div class="kpi-cell">
+    <div class="kpi-val accent">9,2%</div>
+    <div class="kpi-lbl">CAGR LATAM</div>
+  </div>
+</div>
+
+<!-- INTRO -->
+<p>Trabalho no setor de concessões aeroportuárias há anos. Quando falo sobre airport lounges para pessoas de fora da indústria, a reação é sempre parecida: <em>"ah, aquelas salas vip para quem voa na primeira classe."</em></p>
+
+<p>Não é bem assim. E o mercado global deixa isso muito claro.</p>
+
+<p>O setor foi avaliado em <strong>US$ 6,8 bilhões em 2025</strong> e projeta-se dobrar para <strong>US$ 13,2 bilhões até 2034</strong>. Mas o número que mais me chama atenção não é o tamanho do mercado — é onde o crescimento está acontecendo.</p>
+
+<p>A <strong>América Latina é o segundo mercado regional de crescimento mais rápido do mundo</strong>, com CAGR de 9,2% até 2034, à frente de Ásia-Pacífico, América do Norte e Europa. Esse número não é coincidência. É consequência de três forças estruturais que estão convergindo agora na região — e vou detalhar cada uma.</p>
+
+<hr class="divider">
+
+<h2>O que mudou no modelo de negócio do lounge</h2>
+
+<p>Durante décadas, airport lounges eram um benefício de companhia aérea. Você voava na business, tinha status elite, e ganhava acesso como parte do pacote. O lounge era um custo da operação, não um negócio independente.</p>
+
+<p>Dois fenômenos mudaram isso completamente.</p>
+
+<p>O primeiro é a <strong>separação entre operar a sala e distribuir o acesso</strong>. O mercado hoje tem dois modelos que coexistem e se complementam:</p>
+
+<div class="model-grid">
+  <div class="model-card">
+    <span class="model-tag blue">Operador de sala</span>
+    <h4>Constrói e gerencia a experiência física</h4>
+    <p>Responsável por toda a experiência — F&amp;B, equipe, design, serviços. Receita via acesso direto, contratos com cias. aéreas e acordos com agregadores.</p>
+    <div class="model-examples">Exemplos: Plaza Premium Group (270+ lounges globalmente), SATS, Delta Sky Club, Emirates Lounges, Qatar Airways Al Mourjan</div>
+  </div>
+  <div class="model-card">
+    <span class="model-tag green">Agregador de acesso</span>
+    <h4>Conecta portadores de cartão à rede</h4>
+    <p>Não opera nenhuma sala. Conecta portadores de cartão a lounges de terceiros via membership. Receita via mensalidades e fee por visita.</p>
+    <div class="model-examples">Exemplos: Priority Pass (Collinson Group) — 1.800+ lounges, 26M+ membros; LoungeKey; DragonPass — 40M+ membros combinados</div>
+  </div>
+</div>
+
+<p>O Priority Pass não tem uma cadeira sequer. Mas é o maior player do setor. Esse detalhe diz tudo sobre como o modelo de negócio evoluiu.</p>
+
+<p>O segundo fenômeno é a <strong>democratização via cartão de crédito</strong>. Os grandes emissores perceberam que acesso a lounge é um dos benefícios com maior impacto na retenção de portadores de cartões premium. Resultado: o acesso via membership representa hoje <strong>52,7% de todo o mercado global</strong>.</p>
+
+<hr class="divider">
+
+<h2>Segmentação do mercado global</h2>
+
+<h3>Por serviço — distribuição de receita dentro dos lounges</h3>
+<div class="seg-grid">
+  <div class="seg-card" style="background:#C0392B;">
+    <div class="seg-card-label">Food &amp; Beverage</div>
+    <div class="seg-card-val">33,5%</div>
+    <div class="seg-card-sub">Maior share, 2025</div>
+  </div>
+  <div class="seg-card" style="background:#E74C3C;">
+    <div class="seg-card-label">Wi-Fi &amp; Entretenimento</div>
+    <div class="seg-card-val">21,8%</div>
+    <div class="seg-card-sub">CAGR 8,4% até 2034</div>
+  </div>
+  <div class="seg-card" style="background:#EC7063;">
+    <div class="seg-card-label">Instalações de Banho</div>
+    <div class="seg-card-val">18,2%</div>
+    <div class="seg-card-sub">CAGR 7,6% até 2034</div>
+  </div>
+  <div class="seg-card" style="background:#E8735A;">
+    <div class="seg-card-label">Sleeping Pods</div>
+    <div class="seg-card-val">14,9%</div>
+    <div class="seg-card-sub">Mais rápido: CAGR 11,3%</div>
+  </div>
+  <div class="seg-card" style="background:#F1948A;">
+    <div class="seg-card-label">Outros</div>
+    <div class="seg-card-val">11,6%</div>
+    <div class="seg-card-sub">CAGR 8,7% até 2034</div>
+  </div>
+</div>
+
+<h3>Por tipo de acesso</h3>
+<div class="acc-grid">
+  <div class="seg-card" style="background:#1A7A3C;">
+    <div class="seg-card-label">Membership Access</div>
+    <div class="seg-card-val">52,7%</div>
+    <div class="seg-card-sub">Maior share, 2025</div>
+  </div>
+  <div class="seg-card" style="background:#229954;">
+    <div class="seg-card-label">Pay-per-use</div>
+    <div class="seg-card-val">27,3%</div>
+    <div class="seg-card-sub">Mais rápido: CAGR 9,8%</div>
+  </div>
+  <div class="seg-card" style="background:#27AE60;">
+    <div class="seg-card-label">Acesso por Convite</div>
+    <div class="seg-card-val">13,4%</div>
+    <div class="seg-card-sub">CAGR 6,5% até 2034</div>
+  </div>
+  <div class="seg-card" style="background:#6ab87e;">
+    <div class="seg-card-label">Outros</div>
+    <div class="seg-card-val">6,6%</div>
+    <div class="seg-card-sub">CAGR 5,9% até 2034</div>
+  </div>
+</div>
+
+<h3>Por perfil de usuário final</h3>
+<div class="usr-grid">
+  <div class="seg-card" style="background:#6C3483;">
+    <div class="seg-card-label">Viajantes Corporativos</div>
+    <div class="seg-card-val">58,9%</div>
+    <div class="seg-card-sub">Maior share, 2025</div>
+  </div>
+  <div class="seg-card" style="background:#8E44AD;">
+    <div class="seg-card-label">Viajantes de Lazer</div>
+    <div class="seg-card-val">29,8%</div>
+    <div class="seg-card-sub">Mais rápido: CAGR 9,1%</div>
+  </div>
+  <div class="seg-card" style="background:#BB8FCE;">
+    <div class="seg-card-label">Outros</div>
+    <div class="seg-card-val">11,3%</div>
+    <div class="seg-card-sub">CAGR 6,2% até 2034</div>
+  </div>
+</div>
+
+<hr class="divider">
+
+<h2>Panorama regional 2025–2034</h2>
+
+<!-- BAR CHART -->
+<div class="chart-wrap">
+  <div class="chart-title">Receita por região (2025) e CAGR projetado</div>
+
+  <div class="bar-row">
+    <div class="bar-label">APAC</div>
+    <div class="bar-track">
+      <div class="bar-fill" style="width:72%; background:#1355A0;"><span>US$2,46B — 36,2%</span></div>
+    </div>
+    <div class="bar-note"><span class="cagr-pill cagr-blue">8,9%</span></div>
+  </div>
+  <div class="bar-row">
+    <div class="bar-label">N.Am.</div>
+    <div class="bar-track">
+      <div class="bar-fill" style="width:57%; background:#1A6BBF;"><span>US$1,93B — 28,4%</span></div>
+    </div>
+    <div class="bar-note"><span class="cagr-pill cagr-blue">6,8%</span></div>
+  </div>
+  <div class="bar-row">
+    <div class="bar-label">Europa</div>
+    <div class="bar-track">
+      <div class="bar-fill" style="width:44%; background:#2E86C1;"><span>US$1,50B — 22,1%</span></div>
+    </div>
+    <div class="bar-note"><span class="cagr-pill cagr-blue">6,4%</span></div>
+  </div>
+  <div class="bar-row">
+    <div class="bar-label" style="font-weight:700;color:#1A7A3C;">LATAM</div>
+    <div class="bar-track">
+      <div class="bar-fill" style="width:22%; background:#1A7A3C;"><span>US$0,48B — 7,1%</span></div>
+    </div>
+    <div class="bar-note"><span class="cagr-pill cagr-green">9,2% ★</span></div>
+  </div>
+  <div class="bar-row">
+    <div class="bar-label">MEA</div>
+    <div class="bar-track">
+      <div class="bar-fill" style="width:18%; background:#E8A020;"><span>US$0,42B — 6,2%</span></div>
+    </div>
+    <div class="bar-note"><span class="cagr-pill cagr-amber">9,7%</span></div>
+  </div>
+</div>
+
+<div class="highlight">
+  <p>A América Latina tem o <strong>menor volume absoluto</strong> entre as grandes regiões — mas o <strong>segundo maior CAGR do mundo</strong>. Isso é exatamente o sinal que define uma janela estratégica: o mercado ainda não está saturado, mas a velocidade de crescimento já está provada.</p>
+</div>
+
+<hr class="divider">
+
+<h2>Por que a América Latina está acelerando</h2>
+
+<div class="driver">
+  <div class="driver-num">1</div>
+  <div class="driver-body">
+    <h4>Privatização aeroportuária como catalisador de concessões premium</h4>
+    <p>A onda de concessões no Brasil, México e Colômbia criou um pipeline de oportunidades que não existia antes. Quando um aeroporto muda para gestão privada, a lógica muda: receita não-aeronáutica vira prioridade — e o lounge é a categoria com maior receita por metro quadrado dentro do terminal.</p>
+  </div>
+</div>
+
+<div class="driver">
+  <div class="driver-num">2</div>
+  <div class="driver-body">
+    <h4>Emissores de cartão expandindo portfólios premium</h4>
+    <p>Bradesco, Itaú e o Nubank — com o produto Ultravioleta — estão expandindo benefícios de acesso a lounges como elemento central da proposta de valor para o segmento premium. É exatamente o que aconteceu na Índia com HDFC e Citi há dez anos. Em dois a três anos, o tráfego em lounges indianos dobrou.</p>
+  </div>
+</div>
+
+<div class="driver">
+  <div class="driver-num">3</div>
+  <div class="driver-body">
+    <h4>Uma nova geração de viajantes aéreos</h4>
+    <p>O crescimento da classe média e a digitalização bancária criaram uma base de viajantes que voa mais, viaja a trabalho com mais frequência e valoriza experiência acima de preço. Esse perfil é o usuário natural do lounge — especialmente quando o acesso vem embutido no cartão que já usa no dia a dia.</p>
+  </div>
+</div>
+
+<hr class="divider">
+
+<h2>Os mercados âncora da América Latina</h2>
+
+<div class="latam-grid">
+  <div class="latam-card">
+    <div class="latam-flag">● Brasil</div>
+    <h4>Maior mercado da região</h4>
+    <p>Ecossistema bancário sofisticado, pipeline robusto de renovações de concessões e crescimento acelerado de cartões premium via incumbentes e fintechs.</p>
+    <div class="latam-airports">CGH · VCP · GRU · SSA · FOR · POA</div>
+  </div>
+  <div class="latam-card">
+    <div class="latam-flag">● México</div>
+    <h4>Hub AIFA em expansão</h4>
+    <p>2º maior mercado da LATAM. Felipe Ángeles (AIFA) em expansão acelerada. Parcerias com BBVA e Citibanamex em crescimento.</p>
+    <div class="latam-airports">AIFA · GDL · MTY · CUN</div>
+  </div>
+  <div class="latam-card">
+    <div class="latam-flag">● Colômbia</div>
+    <h4>Hub regional emergente</h4>
+    <p>El Dorado como ponto de conexão sul-americano crescente. Concursos de concessão recentes com requisitos de lounge.</p>
+    <div class="latam-airports">BOG · MDE · CTG</div>
+  </div>
+  <div class="latam-card">
+    <div class="latam-flag">● Chile</div>
+    <h4>Gateway transcontinental</h4>
+    <p>Hub premium para conexões com Europa e Oceania. Base de consumidores premium relativamente alta vs. tamanho de mercado.</p>
+    <div class="latam-airports">SCL</div>
+  </div>
+  <div class="latam-card">
+    <div class="latam-flag">● Peru</div>
+    <h4>Turismo premium crescente</h4>
+    <p>Jorge Chávez em expansão. Demanda de turismo de luxo (Machu Picchu, Cusco) atrai perfil premium internacional.</p>
+    <div class="latam-airports">LIM</div>
+  </div>
+  <div class="latam-card">
+    <div class="latam-flag">● Argentina</div>
+    <h4>Potencial em estabilização</h4>
+    <p>Mercado relevante com volatilidade macroeconômica. Recuperação do turismo internacional em 2024–25 reabre atenção ao segmento.</p>
+    <div class="latam-airports">EZE · AEP</div>
+  </div>
+</div>
+
+<hr class="divider">
+
+<h2>A janela estratégica e o ciclo virtuoso</h2>
+
+<p>Uma coisa que aprendi acompanhando o mercado asiático é que essas janelas fecham. Na Ásia-Pacífico, o ciclo foi mais ou menos assim:</p>
+
+<ul class="cycle-list">
+  <li><span class="cycle-n">1</span><span class="cycle-text">Banco local lança cartão premium com acesso a lounge via Priority Pass ou LoungeKey</span></li>
+  <li><span class="cycle-n">2</span><span class="cycle-text">Tráfego de visitantes no lounge aumenta significativamente — às vezes 2–3x em 12 meses</span></li>
+  <li><span class="cycle-n">3</span><span class="cycle-text">Operador de sala investe em expansão e melhoria de experiência para absorver o volume</span></li>
+  <li><span class="cycle-n">4</span><span class="cycle-text">Dados de visitante permitem demonstrar ROI superior ao aeroporto na renovação da concessão</span></li>
+  <li><span class="cycle-n">5</span><span class="cycle-text">Aeroporto reconhece o lounge como ativo estratégico e oferece termos mais favoráveis</span></li>
+  <li><span class="cycle-n">6</span><span class="cycle-text">Melhores termos habilitam novo ciclo de investimento — e o ciclo recomeça</span></li>
+</ul>
+
+<p>Esse ciclo levou 5 a 7 anos para se consolidar na Índia. A América Latina está no início do mesmo processo — com os grandes agregadores globais ainda com penetração limitada em vários mercados secundários da região.</p>
+
+<p>Isso significa que operadores locais com relacionamento direto com emissores de cartão têm uma <strong>janela real de 3 a 5 anos</strong> antes que o modelo global se instale completamente. É o tipo de janela que vale ser notada.</p>
+
+<hr class="divider">
+
+<!-- FOOTER -->
+<div class="article-footer">
+  <p>Análise baseada em: Dataintelo — Airport Lounge Market Research Report 2034 (AD-666299, Mar 2026) · Fortune Business Insights · SNS Insider · Collinson Group · ACI · IATA · Fontes compiladas em junho de 2026.</p>
+  <p>O relatório completo com segmentação detalhada, panorama competitivo de 13 players, economics de concessão e deep dive por mercado está disponível nos comentários.</p>
+  <div class="tags">#AirportLounges &nbsp; #AméricaLatina &nbsp; #AviationIndustry &nbsp; #Concessões &nbsp; #Aeroportos &nbsp; #PremiumTravel &nbsp; #LatinAmerica &nbsp; #CFO &nbsp; #Estratégia</div>
+</div>
+
+
+
+</body></html>
